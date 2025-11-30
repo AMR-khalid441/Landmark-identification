@@ -54,29 +54,6 @@ Comprehensive documentation is available in the `docs/` folder:
 - **[Dataset Collection](docs/dataset_collection.md)**: Dataset collection process, annotation methodology, and tooth condition classification
 - **[Baseline Models](docs/baseline_models.md)**: Baseline model architectures and complete pipeline
 
-## Quick Start
-
-### Prerequisites
-
-- Python 3.8+
-- PyTorch or TensorFlow
-- Open3D for 3D processing
-- GPU recommended for training
-
-### Installation
-
-```bash
-# Clone the repository
-git clone <repository-url>
-cd "Landmark identification"
-
-# Create virtual environment
-python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-```
 
 ## Landmark Types
 
@@ -124,8 +101,4 @@ The system requires diverse 3D dental models representing:
 - [ ] Training and evaluation
 - [ ] Measurement system development
 
-
----
-
-**Note**: This project is in active development. Documentation and code will be updated as the project progresses.
 
